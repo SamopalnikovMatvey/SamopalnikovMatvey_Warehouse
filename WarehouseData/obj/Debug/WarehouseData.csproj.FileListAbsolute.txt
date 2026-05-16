@@ -1,0 +1,6 @@
+C:\Users\samop\source\repos\Warehouse\WarehouseData\bin\Debug\WarehouseData.dll
+C:\Users\samop\source\repos\Warehouse\WarehouseData\bin\Debug\WarehouseData.pdb
+C:\Users\samop\source\repos\Warehouse\WarehouseData\obj\Debug\WarehouseData.csproj.AssemblyReference.cache
+C:\Users\samop\source\repos\Warehouse\WarehouseData\obj\Debug\WarehouseData.csproj.CoreCompileInputs.cache
+C:\Users\samop\source\repos\Warehouse\WarehouseData\obj\Debug\WarehouseData.dll
+C:\Users\samop\source\repos\Warehouse\WarehouseData\obj\Debug\WarehouseData.pdb

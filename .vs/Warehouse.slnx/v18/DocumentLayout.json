@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\samop\\source\\repos\\Warehouse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|c:\\users\\samop\\source\\repos\\warehouse\\warehousedata\\context\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\context\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedatatests\\catalogservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|solutionrelative:warehousedatatests\\catalogservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedatatests\\orgservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|solutionrelative:warehousedatatests\\orgservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehouse\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|solutionrelative:warehouse\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehouse\\resources\\dictionarybasic.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|solutionrelative:warehouse\\resources\\dictionarybasic.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehouse\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{675E1E79-67C4-4F90-A280-D95B7C55B5A2}|Warehouse\\Warehouse.csproj|solutionrelative:warehouse\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\services\\whservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\services\\whservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedata\\services\\orgservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E117D81-C0F0-4486-A83C-29E75A1224FA}|WarehouseData\\WarehouseData.csproj|solutionrelative:warehousedata\\services\\orgservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedatatests\\whservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|solutionrelative:warehousedatatests\\whservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedatatests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|solutionrelative:warehousedatatests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|C:\\Users\\samop\\source\\repos\\Warehouse\\warehousedatatests\\invoiceservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997CDB3A-4611-4A3E-A495-E81BE6FC2A18}|WarehouseDataTests\\WarehouseDataTests.csproj|solutionrelative:warehousedatatests\\invoiceservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Manufacturer.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:57:10.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Category.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:56:47.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrgServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\OrgServiceTests.cs",
+              "RelativeDocumentMoniker": "WarehouseDataTests\\OrgServiceTests.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\OrgServiceTests.cs",
+              "RelativeToolTip": "WarehouseDataTests\\OrgServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:01:41.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppData.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\AppData.cs",
+              "RelativeDocumentMoniker": "Warehouse\\AppData.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\AppData.cs",
+              "RelativeToolTip": "Warehouse\\AppData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:47:22.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Warehouse.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Warehouse.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Warehouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:56:20.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Supplier.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T16:02:13.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CatalogServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\CatalogServiceTests.cs",
+              "RelativeDocumentMoniker": "WarehouseDataTests\\CatalogServiceTests.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\CatalogServiceTests.cs",
+              "RelativeToolTip": "WarehouseDataTests\\CatalogServiceTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:01:23.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Warehouse\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\MainWindow.xaml",
+              "RelativeToolTip": "Warehouse\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T13:34:27.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Context\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Context\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Context\\ApplicationContext.cs",
+              "RelativeToolTip": "WarehouseData\\Context\\ApplicationContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:54:17.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Product.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:57:31.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Invoice.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:57:49.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Organization.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Models\\Organization.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Models\\Organization.cs",
+              "RelativeToolTip": "WarehouseData\\Models\\Organization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T12:54:55.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WhService.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\WhService.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Services\\WhService.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\WhService.cs",
+              "RelativeToolTip": "WarehouseData\\Services\\WhService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T13:16:12.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DictionaryBasic.xaml",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\Resources\\DictionaryBasic.xaml",
+              "RelativeDocumentMoniker": "Warehouse\\Resources\\DictionaryBasic.xaml",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\Warehouse\\Resources\\DictionaryBasic.xaml",
+              "RelativeToolTip": "Warehouse\\Resources\\DictionaryBasic.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T14:37:23.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrgService.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\OrgService.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Services\\OrgService.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\OrgService.cs",
+              "RelativeToolTip": "WarehouseData\\Services\\OrgService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:55:05.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Services\\InvoiceService.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\InvoiceService.cs",
+              "RelativeToolTip": "WarehouseData\\Services\\InvoiceService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:55:02.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CatalogService.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\CatalogService.cs",
+              "RelativeDocumentMoniker": "WarehouseData\\Services\\CatalogService.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseData\\Services\\CatalogService.cs",
+              "RelativeToolTip": "WarehouseData\\Services\\CatalogService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:54:56.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WhServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\WhServiceTests.cs",
+              "RelativeDocumentMoniker": "WarehouseDataTests\\WhServiceTests.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\WhServiceTests.cs",
+              "RelativeToolTip": "WarehouseDataTests\\WhServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:01:48.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\ProductServiceTests.cs",
+              "RelativeDocumentMoniker": "WarehouseDataTests\\ProductServiceTests.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\ProductServiceTests.cs",
+              "RelativeToolTip": "WarehouseDataTests\\ProductServiceTests.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:01:45.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InvoiceServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\InvoiceServiceTests.cs",
+              "RelativeDocumentMoniker": "WarehouseDataTests\\InvoiceServiceTests.cs",
+              "ToolTip": "C:\\Users\\samop\\source\\repos\\Warehouse\\WarehouseDataTests\\InvoiceServiceTests.cs",
+              "RelativeToolTip": "WarehouseDataTests\\InvoiceServiceTests.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:01:34.914Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
